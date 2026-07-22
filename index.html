@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>one-Drive Fahrschule Köln – Dein Führerschein in Neustadt-Nord | Klasse B, Motorrad &amp; Intensivkurs</title>
+<meta name="description" content="one-Drive Fahrschule in Köln-Neustadt-Nord (Bismarckstraße 32). Moderne, persönliche Führerscheinausbildung – Klasse B, Anhänger B96/BE, Motorrad A/A2/A1 und Intensivkurse. Jetzt unverbindlich anfragen." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --teal:#12B5A6;
+    --teal-deep:#0A5C5E;
+    --teal-dark:#084b4d;
+    --teal-soft:#e6f6f3;
+    --ink:#0E1417;
+    --ink-2:#28323a;
+    --muted:#5d6a70;
+    --line:#e6edec;
+    --bg:#ffffff;
+    --bg-soft:#f3f8f7;
+    --bg-soft-2:#e9f2f0;
+    --graphite:#0E1417;
+    --graphite-2:#141d22;
+    --radius:20px;
+    --shadow:0 22px 60px -22px rgba(10,40,42,.30);
+    --shadow-sm:0 10px 28px -14px rgba(10,40,42,.24);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4,.display{font-family:'Poppins',sans-serif;line-height:1.12;letter-spacing:-.015em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:.72rem;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--teal-deep);
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--teal);border-radius:2px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:'Poppins',sans-serif;font-weight:600;font-size:.96rem;
+    padding:15px 28px;border-radius:14px;cursor:pointer;border:0;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--teal);color:#042d2c;box-shadow:0 14px 30px -12px rgba(18,181,166,.65)}
+  .btn-primary:hover{background:#0fa596;transform:translateY(-2px)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(4px)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+  .btn-outline{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-outline:hover{border-color:var(--teal);color:var(--teal-deep);transform:translateY(-2px)}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.9);
+    backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo-mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(140deg,var(--teal),var(--teal-deep));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:800;font-size:1.35rem;flex:none;box-shadow:0 8px 20px -8px rgba(10,92,94,.75)}
+  .logo-txt{display:flex;flex-direction:column;line-height:1.04}
+  .logo-txt b{font-family:'Poppins';font-weight:800;font-size:1.14rem;color:var(--ink);letter-spacing:-.02em}
+  .logo-txt b span{color:var(--teal-deep)}
+  .logo-txt small{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-weight:500;font-size:.94rem;color:var(--ink-2);transition:color .15s}
+  .nav-links a:hover{color:var(--teal-deep)}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .nav-phone{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem;color:var(--ink)}
+  .nav-phone svg{color:var(--teal-deep)}
+  .burger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+  .burger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px;transition:.2s}
+
+  /* HERO — split, graphite left + image right (distinct from full-bleed) */
+  .hero{background:var(--graphite);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-30%;left:-10%;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(18,181,166,.28),transparent 62%);filter:blur(10px);z-index:0}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:0;align-items:stretch;position:relative;z-index:1}
+  .hero-left{padding:92px 56px 92px 0;display:flex;flex-direction:column;justify-content:center;max-width:620px}
+  .hero .eyebrow{color:#63e6d6}
+  .hero .eyebrow::before{background:var(--teal)}
+  .hero h1{font-size:clamp(2.35rem,5.4vw,3.9rem);font-weight:800;margin-bottom:22px;letter-spacing:-.025em}
+  .hero h1 .hl{color:var(--teal);position:relative}
+  .hero p.lead{font-size:clamp(1.05rem,2.1vw,1.24rem);color:rgba(255,255,255,.82);max-width:520px;margin-bottom:32px;font-weight:400}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:11px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:11px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+    font-size:.84rem;font-weight:600;backdrop-filter:blur(4px)}
+  .chip svg{color:var(--teal)}
+  .hero-right{position:relative;min-height:520px;overflow:hidden;border-left:1px solid rgba(255,255,255,.06);
+    background:
+      radial-gradient(120% 95% at 82% 12%, rgba(18,181,166,.36), transparent 55%),
+      radial-gradient(95% 75% at 15% 92%, rgba(10,92,94,.6), transparent 60%),
+      linear-gradient(150deg,#103031 0%, #0b1f21 55%, #0a1013 100%);}
+  .hero-right::before{content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(118deg, rgba(255,255,255,.055) 0 1.5px, transparent 1.5px 52px);
+    -webkit-mask-image:linear-gradient(180deg,transparent,#000 26%,#000 74%,transparent);
+    mask-image:linear-gradient(180deg,transparent,#000 26%,#000 74%,transparent)}
+  .hero-art-mark{position:absolute;right:2%;top:50%;transform:translateY(-52%);z-index:1;
+    font-family:'Poppins';font-weight:800;font-size:clamp(13rem,25vw,23rem);line-height:.8;
+    color:rgba(255,255,255,.05);letter-spacing:-.06em;user-select:none;pointer-events:none}
+  .hero-art-tag{position:absolute;left:26px;top:34px;z-index:2;display:inline-flex;align-items:center;gap:9px;
+    padding:9px 15px;border-radius:11px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+    font-family:'Poppins';font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#8ff0e2}
+  .hero-art-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(18,181,166,.22)}
+  .hero-badge{position:absolute;left:22px;bottom:22px;z-index:3;background:rgba(255,255,255,.96);color:var(--ink);
+    border-radius:15px;padding:14px 18px;box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:12px}
+  .hero-badge .ic{width:40px;height:40px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);display:flex;align-items:center;justify-content:center;flex:none}
+  .hero-badge b{font-family:'Poppins';font-weight:700;font-size:.98rem;display:block;line-height:1.2}
+  .hero-badge small{color:var(--muted);font-size:.78rem}
+
+  /* STATS */
+  .stats{background:var(--teal-deep)}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:34px 0}
+  .stat{text-align:center;padding:8px 12px;position:relative;color:#fff}
+  .stat:not(:last-child)::after{content:"";position:absolute;right:0;top:20%;height:60%;width:1px;background:rgba(255,255,255,.18)}
+  .stat .num{font-family:'Poppins';font-weight:800;font-size:clamp(1.35rem,3.4vw,2rem);color:#fff;line-height:1.05}
+  .stat .lbl{font-size:.8rem;color:rgba(255,255,255,.74);margin-top:7px;font-weight:500}
+
+  /* SECTIONS */
+  section{padding:92px 0}
+  .sec-head{max-width:680px;margin-bottom:54px}
+  .sec-head.center{margin:0 auto 54px;text-align:center}
+  .sec-head h2{font-size:clamp(1.85rem,4vw,2.75rem);font-weight:800;margin-bottom:16px}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+  .soft{background:var(--bg-soft)}
+
+  /* ABOUT split */
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:4/3;background:var(--bg-soft-2)}
+  .about-media img{width:100%;height:100%;object-fit:cover}
+  .about-badge{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:12px}
+  .about-badge b{font-family:'Poppins';font-weight:800;font-size:1.05rem;display:block}
+  .about-badge small{color:var(--muted);font-size:.8rem}
+  .about-badge .ic{width:40px;height:40px;border-radius:10px;background:var(--teal-soft);color:var(--teal-deep);display:flex;align-items:center;justify-content:center;flex:none}
+  .about-copy p{color:var(--ink-2);margin-bottom:18px;font-size:1.04rem}
+  .ticks{list-style:none;display:flex;flex-direction:column;gap:13px;margin-top:24px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--ink-2)}
+  .ticks li svg{flex:none;color:var(--teal-deep);margin-top:3px}
+
+  /* WHY cards */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;
+    box-shadow:var(--shadow-sm);transition:transform .2s, box-shadow .2s}
+  .vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .vicon{width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#dff4f0,#c9ece6);color:var(--teal-deep);margin-bottom:18px}
+  .vcard h3{font-size:1.2rem;font-weight:700;margin-bottom:10px}
+  .vcard p{color:var(--muted);font-size:.98rem}
+
+  /* CLASSES */
+  .class-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+  .cls{cursor:pointer;border:1px solid var(--line);border-radius:16px;padding:26px 22px;background:#fff;
+    transition:transform .18s, box-shadow .18s, border-color .18s;position:relative;overflow:hidden}
+  .cls::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal-deep));opacity:0;transition:.18s}
+  .cls:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+  .cls:hover::before{opacity:1}
+  .cls .badge{font-family:'Poppins';font-weight:800;font-size:1.7rem;color:var(--ink);line-height:1}
+  .cls .cat{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:14px;display:block}
+  .cls .nm{font-weight:700;font-size:.95rem;margin:10px 0 4px}
+  .cls .more{font-size:.82rem;color:var(--muted);display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-weight:700}
+  .cls .more svg{transition:transform .18s}
+  .cls:hover .more{color:var(--teal-deep)}
+  .cls:hover .more svg{transform:translateX(3px)}
+
+  /* ABLAUF steps */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+  .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 20px;box-shadow:var(--shadow-sm);position:relative}
+  .step .n{width:38px;height:38px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);font-family:'Poppins';font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .step h3{font-size:1.02rem;font-weight:700;margin-bottom:7px}
+  .step p{color:var(--muted);font-size:.88rem}
+
+  /* AUSBILDUNG two-col */
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .edu{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .edu .top{padding:32px 34px 26px;border-bottom:1px solid var(--line)}
+  .edu .tag{display:inline-block;font-family:'Poppins';font-weight:700;font-size:.72rem;letter-spacing:.14em;
+    text-transform:uppercase;color:#fff;background:var(--teal-deep);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .edu h3{font-size:1.5rem;font-weight:800;margin-bottom:12px}
+  .edu .top p{color:var(--muted)}
+  .edu .body{padding:26px 34px 34px}
+  .edu ul{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .edu li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+  .edu li svg{flex:none;color:var(--teal-deep);margin-top:3px}
+  .edu li b{font-weight:700}
+  .hours{margin-top:22px;background:var(--bg-soft);border-radius:14px;padding:18px 20px}
+  .hours h4{font-family:'Poppins';font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+  .hours .row{display:flex;justify-content:space-between;gap:14px;font-size:.9rem;padding:5px 0;border-bottom:1px dashed var(--line)}
+  .hours .row:last-child{border-bottom:0}
+  .hours .row span:last-child{font-weight:700;text-align:right}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+  .qa button{width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:22px 24px;
+    font-family:'Poppins';font-weight:600;font-size:1.03rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .qa button svg{flex:none;color:var(--teal-deep);transition:transform .2s}
+  .qa.open button svg{transform:rotate(45deg)}
+  .qa .ans{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2)}
+  .qa .ans p{padding:0 24px 22px;font-size:.98rem}
+  .qa.open .ans{max-height:320px}
+
+  /* CONTACT / FORM */
+  .contact{background:var(--graphite);color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:start}
+  .contact h2{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:16px}
+  .contact .lead{color:rgba(255,255,255,.72);font-size:1.08rem;margin-bottom:30px}
+  .cinfo{display:flex;flex-direction:column;gap:18px;margin-bottom:22px}
+  .cinfo a,.cinfo div{display:flex;align-items:center;gap:14px;color:#fff;font-weight:500}
+  .cinfo .ci{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:var(--teal);flex:none}
+  .cinfo small{display:block;color:rgba(255,255,255,.55);font-weight:500;font-size:.78rem}
+  .mapbox{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);margin-bottom:6px}
+  .mapbox iframe{width:100%;height:200px;border:0;display:block;filter:grayscale(.2)}
+  .form-card{background:#fff;border-radius:22px;padding:34px;color:var(--ink);box-shadow:var(--shadow)}
+  .form-card h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+  .form-card p.fh{color:var(--muted);font-size:.94rem;margin-bottom:22px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-weight:600;font-size:.85rem;margin-bottom:7px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;
+    font-size:.96rem;background:var(--bg-soft);transition:border-color .15s, background .15s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-note{font-size:.78rem;color:var(--muted);margin-top:6px}
+  .form-success{display:none;text-align:center;padding:30px 10px}
+  .form-success svg{color:#12b58a;margin-bottom:14px}
+  .form-success h3{margin-bottom:8px}
+  .form-success p{color:var(--muted)}
+
+  /* FOOTER */
+  footer{background:#0a1013;color:rgba(255,255,255,.6);padding:58px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:38px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .foot-brand .logo-mark{width:42px;height:42px;font-size:1.2rem}
+  .foot-brand b{font-family:'Poppins';font-weight:800;font-size:1.12rem;color:#fff}
+  .foot-brand b span{color:var(--teal)}
+  .foot-col h4{color:#fff;font-family:'Poppins';font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .foot-col a,.foot-col p{color:rgba(255,255,255,.6);font-size:.92rem;display:block;margin-bottom:9px;transition:color .15s}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;font-size:.82rem;color:rgba(255,255,255,.42)}
+  .foot-desc{font-size:.92rem;max-width:340px;margin-bottom:16px}
+
+  /* MODAL */
+  .modal-overlay{position:fixed;inset:0;background:rgba(8,20,22,.66);backdrop-filter:blur(4px);
+    z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal-overlay.open{display:flex;animation:fade .2s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .modal{background:#fff;border-radius:22px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;
+    box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:pop .25s cubic-bezier(.2,.8,.3,1)}
+  @keyframes pop{from{transform:translateY(16px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+  .modal-head{padding:30px 32px 22px;border-bottom:1px solid var(--line);position:relative}
+  .modal-head .cat{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep)}
+  .modal-head .big{font-family:'Poppins';font-weight:800;font-size:2rem;margin:6px 0 2px;color:var(--teal-deep)}
+  .modal-head h3{font-size:1.15rem;font-weight:700}
+  .modal-close{position:absolute;top:22px;right:22px;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+  .modal-close:hover{background:var(--bg-soft);transform:rotate(90deg)}
+  .modal-body{padding:26px 32px 32px}
+  .modal-body p{color:var(--ink-2);margin-bottom:16px}
+  .modal-body ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:22px}
+  .modal-body li{display:flex;gap:10px;font-size:.95rem;color:var(--ink-2)}
+  .modal-body li svg{color:var(--teal-deep);flex:none;margin-top:3px}
+  .modal-body .btn{width:100%}
+  .modal-body .disc{font-size:.76rem;color:var(--muted);margin-top:14px;text-align:center}
+
+  @media(max-width:920px){
+    .nav-links,.nav-phone,.nav-cta{display:none}
+    .burger{display:flex}
+    .why-grid,.edu-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-left{padding:64px 0 40px;max-width:none}
+    .hero-right{min-height:340px;margin:0 -24px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .stats .grid{grid-template-columns:repeat(2,1fr);gap:24px 8px}
+    .stat:nth-child(2)::after{display:none}
+    .foot-grid{grid-template-columns:1fr;gap:26px}
+    .mobile-menu.open{display:flex}
+  }
+  @media(max-width:520px){
+    section{padding:62px 0}
+    .frow{grid-template-columns:1fr}
+    .stat::after{display:none!important}
+    .steps{grid-template-columns:1fr}
+  }
+  .mobile-menu{display:none;flex-direction:column;gap:4px;padding:12px 24px 20px;border-top:1px solid var(--line);background:#fff}
+  .mobile-menu a{padding:12px 4px;font-weight:600;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  .mobile-menu .btn{margin-top:12px}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <span class="logo-mark">1</span>
+      <span class="logo-txt"><b>one&#8209;<span>Drive</span></b><small>Fahrschule Köln</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ueber">Über uns</a>
+      <a href="#klassen">Führerschein</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+4922178949730" class="nav-phone">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0221 78949730
+      </a>
+      <button class="btn btn-primary" onclick="openEnquiry()">Jetzt anfragen</button>
+    </div>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#ueber" onclick="toggleMenu()">Über uns</a>
+    <a href="#klassen" onclick="toggleMenu()">Führerschein</a>
+    <a href="#ablauf" onclick="toggleMenu()">Ablauf</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+    <button class="btn btn-primary" onclick="toggleMenu();openEnquiry()">Jetzt anfragen</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <span class="eyebrow">Fahrschule · Köln-Neustadt-Nord</span>
+        <h1>Dein Führerschein.<br><span class="hl">Klar. Modern.</span> Persönlich.</h1>
+        <p class="lead">Willkommen bei one-Drive – deiner Fahrschule mitten in Köln an der Bismarckstraße. Entspannte, empathische Ausbildung, die dich Schritt für Schritt sicher bis zur bestandenen Prüfung begleitet.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="openEnquiry()">Kostenlos anfragen</button>
+          <a href="#klassen" class="btn btn-ghost">Führerschein ansehen</a>
+        </div>
+        <div class="hero-chips">
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Klasse B &amp; Anhänger</span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Motorrad A / A2 / A1</span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Intensivkurs möglich</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <span class="hero-art-tag"><span class="dot"></span>one-Drive Köln</span>
+        <span class="hero-art-mark" aria-hidden="true">1</span>
+        <div class="hero-badge">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span>
+          <div><b>Bismarckstraße 32</b><small>50672 Köln · Neustadt-Nord</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="stat"><div class="num">Klasse&nbsp;B</div><div class="lbl">Dein Pkw-Führerschein</div></div>
+      <div class="stat"><div class="num">B96 · BE</div><div class="lbl">Auto mit Anhänger</div></div>
+      <div class="stat"><div class="num">A · A2 · A1</div><div class="lbl">Motorrad-Führerschein</div></div>
+      <div class="stat"><div class="num">Köln</div><div class="lbl">Mitten in Neustadt-Nord</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ÜBER UNS -->
+<section id="ueber">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media">
+        <img src="assets/detail.png" alt="Modernes Fahrschulauto der one-Drive Fahrschule Köln" />
+        <div class="about-badge">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span>
+          <div><b>Köln-Neustadt</b><small>Bismarckstraße 32</small></div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">Über uns</span>
+        <h2 style="font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;margin-bottom:16px">Deine moderne Fahrschule in Köln</h2>
+        <p>one-Drive ist deine Fahrschule mitten in Köln-Neustadt-Nord. Bei uns bist du keine Nummer: Wir nehmen uns Zeit für dich, gehen in Ruhe auf dein Tempo ein und begleiten dich persönlich – vom ersten Kennenlernen bis zur bestandenen Prüfung.</p>
+        <p>Ob Pkw, Anhänger oder Motorrad – bei uns lernst du in entspannter, empathischer Atmosphäre. Wir erklären verständlich, planen deine Termine gemeinsam und bereiten dich gezielt auf Theorie und Praxis vor.</p>
+        <ul class="ticks">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Persönliche, geduldige Betreuung in deinem Tempo</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Zentral in Köln – Bismarckstraße 32, Neustadt-Nord</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Pkw, Anhänger &amp; Motorrad – plus Intensivkurse</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Warum one-Drive</span>
+      <h2>Entspannt, modern &amp; sicher ans Steuer</h2>
+      <p>Wer eine persönliche Fahrschule sucht, die sich wirklich Zeit nimmt, ist bei uns richtig.</p>
+    </div>
+    <div class="why-grid">
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Persönliche Betreuung</h3>
+        <p>Bei uns kennst du dein Team persönlich. Wir begleiten dich mit Geduld und gehen entspannt auf deine Fragen ein – bis alles sitzt.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect x="2" y="2" width="20" height="8" rx="2"/><path d="M2 12h20M7 22V12M17 22V12"/></svg></div>
+        <h3>Pkw, Anhänger &amp; Motorrad</h3>
+        <p>Von Klasse B über Anhänger (B96/BE) bis zum Motorrad (A, A2, A1) – wir begleiten dich zu deiner Wunschklasse.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Gut vorbereitet in die Prüfung</h3>
+        <p>Gezielte Vorbereitung auf Theorie und Praxis – damit du entspannt und sicher in deine Prüfung gehst.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="klassen">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Führerschein-Klassen</span>
+      <h2>Welche Klasse passt zu dir?</h2>
+      <p>Tippe auf eine Karte für alle Details. Du bist unsicher? Wir beraten dich kostenlos.</p>
+    </div>
+    <div class="class-grid" id="classGrid"></div>
+    <p style="text-align:center;color:var(--muted);margin-top:26px;font-size:.94rem">Nicht sicher, welche Klasse die richtige ist? <a href="#" onclick="openEnquiry();return false" style="color:var(--teal-deep);font-weight:700">Wir beraten dich kostenlos &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ABLAUF -->
+<section id="ablauf" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">So läuft's</span>
+      <h2>In 5 Schritten zum Führerschein</h2>
+      <p>Von der ersten Frage bis zum Schein – wir begleiten dich durch jeden Schritt.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Kennenlernen</h3><p>Melde dich unverbindlich – wir klären deine Fragen und deine Wunschklasse.</p></div>
+      <div class="step"><div class="n">2</div><h3>Anmeldung</h3><p>Wir kümmern uns gemeinsam um Antrag und Unterlagen für deine Fahrerlaubnis.</p></div>
+      <div class="step"><div class="n">3</div><h3>Theorie</h3><p>Der Theorieunterricht bereitet dich verständlich auf die theoretische Prüfung vor.</p></div>
+      <div class="step"><div class="n">4</div><h3>Praxis</h3><p>Fahrstunden in deinem Tempo – Schritt für Schritt sicher ans Steuer.</p></div>
+      <div class="step"><div class="n">5</div><h3>Prüfung</h3><p>Gut vorbereitet zur theoretischen und praktischen Prüfung – und zum Führerschein.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- THEORIE & PRAXIS -->
+<section id="unterricht">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Deine Ausbildung</span>
+      <h2>Theorie &amp; Praxis – Schritt für Schritt</h2>
+      <p>So läuft deine Ausbildung bei one-Drive ab.</p>
+    </div>
+    <div class="edu-grid">
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Theorie</span>
+          <h3>Theoretischer Unterricht</h3>
+          <p>Parallel zur Praxis machst du deine Theorie. Wir bereiten dich verständlich und in Ruhe auf die theoretische Prüfung vor.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Klasse B: <b>12 Doppelstunden</b> Grundstoff (à 90 Min) + Zusatzstoff</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Verständliche Erklärungen in entspannter Atmosphäre</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Bei Vorbesitz einer Klasse verkürzt sich der Unterricht</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Theorie &amp; Büro</h4>
+            <div class="row"><span>Termine</span><span>nach Vereinbarung</span></div>
+            <div class="row"><span>Am besten</span><span>einfach anrufen</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Praxis</span>
+          <h3>Praktischer Fahrunterricht</h3>
+          <p>Im praktischen Unterricht bringt dich dein Fahrlehrer Schritt für Schritt sicher ans Steuer – in deinem Tempo.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Individuelles Tempo – so viele Stunden, wie du brauchst</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Gemeinsame, unkomplizierte Terminplanung</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Gezielte Vorbereitung auf die praktische Prüfung</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Vorgeschriebene Sonderfahrten (Kl. B)</h4>
+            <div class="row"><span>Überland (Bundes-/Landstraße)</span><span>5 Stunden</span></div>
+            <div class="row"><span>Autobahn</span><span>4 Stunden</span></div>
+            <div class="row"><span>Dämmerung / Dunkelheit</span><span>3 Stunden</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Häufige Fragen</span>
+      <h2>Gut zu wissen</h2>
+      <p>Antworten auf die Fragen, die vor dem Start am häufigsten kommen.</p>
+    </div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow" style="color:#63e6d6">Kontakt &amp; Anmeldung</span>
+        <h2>Starte jetzt deinen Führerschein.</h2>
+        <p class="lead">Besuch uns in Köln-Neustadt-Nord oder ruf uns einfach an – wir beraten dich gerne persönlich und melden uns schnellstmöglich bei dir zurück.</p>
+        <div class="cinfo">
+          <a href="tel:+4922178949730"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span>0221 78949730<small>Ruf uns direkt an – wir beraten dich gern</small></span></a>
+          <div><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span><span>Bismarckstraße 32, 50672 Köln<small>Köln-Neustadt-Nord</small></span></div>
+        </div>
+        <div class="mapbox">
+          <iframe title="Standort one-Drive Fahrschule Köln" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Bismarckstra%C3%9Fe%2032%2C%2050672%20K%C3%B6ln&output=embed"></iframe>
+        </div>
+        <p style="font-size:.86rem;color:rgba(255,255,255,.6);border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:14px">Termine für Theorie und Anmeldung nach Vereinbarung – am besten kurz anrufen, dann finden wir gemeinsam einen passenden Termin.</p>
+      </div>
+      <!-- FORM -->
+      <div class="form-card">
+        <div id="formInner">
+          <h3>Unverbindlich anfragen</h3>
+          <p class="fh">Fülle das Formular aus – wir melden uns bei dir.</p>
+          <form onsubmit="submitForm(event)">
+            <div class="frow">
+              <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+              <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+            </div>
+            <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+            <div class="field"><label>Wunschklasse</label>
+              <select id="f_class">
+                <option>Klasse B (Pkw)</option>
+                <option>Automatik / B197</option>
+                <option>Begleitetes Fahren ab 17 (BF17)</option>
+                <option>Anhänger (B96 / BE)</option>
+                <option>Motorrad (A / A2 / A1)</option>
+                <option>Intensivkurs</option>
+                <option>Noch unsicher</option>
+              </select>
+            </div>
+            <div class="field"><label>Nachricht (optional)</label><textarea rows="2" placeholder="Deine Frage an uns…"></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+            <p class="form-note">Mit dem Absenden erklärst du dich mit der Verarbeitung deiner Daten zur Kontaktaufnahme einverstanden.</p>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <h3>Danke, wir haben deine Anfrage!</h3>
+          <p>Wir melden uns schnellstmöglich bei dir zurück. Bis bald bei one-Drive!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark">1</span><b>one&#8209;<span>Drive</span></b></div>
+        <p class="foot-desc">Deine moderne Fahrschule in Köln-Neustadt-Nord. Persönliche Ausbildung für Pkw, Anhänger und Motorrad – entspannt, geduldig und sicher ans Steuer.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Standort</h4>
+        <p>Bismarckstraße 32<br>50672 Köln-Neustadt-Nord</p>
+        <a href="tel:+4922178949730">0221 78949730</a>
+      </div>
+      <div class="foot-col">
+        <h4>Führerschein</h4>
+        <a href="#klassen">Klasse B (Pkw)</a>
+        <a href="#klassen">Anhänger B96 / BE</a>
+        <a href="#klassen">Motorrad A / A2 / A1</a>
+        <a href="#kontakt">Jetzt anfragen</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 one-Drive Fahrschule UG · Köln</span>
+      <span>Impressum · Datenschutz</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+/* ---- Führerscheinklassen ---- */
+const CLASSES = [
+  {code:'B', cat:'Pkw', name:'Der Auto-Führerschein', desc:'Deine neue Freiheit auf vier Rädern. Die klassische Fahrerlaubnis für Pkw bis 3.500 kg zulässiger Gesamtmasse – auch mit kleinem Anhänger bis 750 kg. Beginn schon mit 17½ Jahren, den Führerschein erhältst du mit 18.',
+    points:['Pkw bis 3.500 kg zGM · Anhänger bis 750 kg','Start ab 17½, Führerschein ab 18 Jahren','Theorie: 12 Doppelstunden Grundstoff (à 90 Min) + Zusatzstoff','Persönliche Ausbildung mitten in Köln']},
+  {code:'Aut.', cat:'Pkw · Automatik', name:'Automatik &amp; B197', desc:'Kein Kuppeln, kein Schalten – so kannst du dich in der Praxis besser auf den Straßenverkehr konzentrieren. Mit der Variante B197 machst du Prüfung und den Großteil der Ausbildung auf Automatik und darfst danach trotzdem Schalt- und Automatikwagen fahren. Sprich uns an, welche Variante zu dir passt.',
+    points:['Entspanntes Fahren-Lernen ohne Schalten','B197: danach Schalt- UND Automatikwagen erlaubt','Mehr Konzentration auf den Verkehr','Wir beraten dich, welche Variante passt']},
+  {code:'BF17', cat:'Begleitetes Fahren', name:'Führerschein ab 17', desc:'Mit dem begleiteten Fahren ab 17 (BF17) startest du früher: Nach bestandener Prüfung darfst du mit einer eingetragenen Begleitperson fahren und sammelst so schon vor dem 18. Geburtstag wertvolle Erfahrung.',
+    points:['Ausbildung &amp; Prüfung ab 17 Jahren','Fahren mit eingetragener Begleitperson','Mehr Routine, bevor du allein fährst','Aufbau wie die normale Klasse B']},
+  {code:'B96 · BE', cat:'Anhänger', name:'Pkw mit Anhänger', desc:'Du willst einen größeren Anhänger ziehen – Wohnwagen, Pferde- oder Bootsanhänger? Mit B96 bzw. der Klasse BE erweiterst du deine Klasse B für schwerere Anhänger. Sprich uns einfach an – wir beraten dich zu deiner Anhänger-Ausbildung.',
+    points:['B96: Gespann über 3.500 kg (Schulung, keine Prüfung)','BE: Anhänger bis 3.500 kg zGM','Ideal für Wohnwagen, Pferde- oder Bootsanhänger','Aufbauend auf deiner Klasse B']},
+  {code:'A · A2 · A1', cat:'Motorrad', name:'Motorrad-Führerschein', desc:'Vom Leichtkraftrad bis zum großen Motorrad: Wir bilden dich in den Motorradklassen A1, A2 und A aus – je nach Alter und Vorbesitz. Sprich uns an, welche Klasse zu dir passt, dann planen wir deinen Weg aufs Bike.',
+    points:['A1: Leichtkrafträder ab 16 Jahren','A2: mittlere Motorräder ab 18 Jahren','A: alle Motorräder (nach Alter/Aufstieg)','Persönliche Beratung zur passenden Klasse']},
+  {code:'Intensiv', cat:'Schnell zum Schein', name:'Intensivkurs', desc:'Du willst zügig zum Führerschein? Im Intensivkurs bündeln wir Theorie und Praxis in kurzer Zeit, damit du schnell ans Ziel kommst. Frag uns nach den aktuellen Terminen und dem passenden Ablauf für dich.',
+    points:['Theorie kompakt in kurzer Zeit','Praxis eng getaktet nach Absprache','Ideal, wenn es schnell gehen soll','Termine &amp; Ablauf auf Anfrage']},
+];
+const grid = document.getElementById('classGrid');
+CLASSES.forEach((c,i)=>{
+  const el=document.createElement('div');
+  el.className='cls';
+  el.onclick=()=>openClass(i);
+  el.innerHTML=`<span class="cat">${c.cat}</span><div class="badge">${c.code}</div><div class="nm">${c.name}</div>
+    <span class="more">Details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>`;
+  grid.appendChild(el);
+});
+
+/* ---- FAQ ---- */
+const FAQ = [
+  {q:'Wo finde ich one-Drive?', a:'Du findest uns in der Bismarckstraße 32, 50672 Köln – mitten in Köln-Neustadt-Nord und gut erreichbar. Am besten rufst du kurz an: 0221 78949730.'},
+  {q:'Welche Führerschein-Klassen bietet ihr an?', a:'Wir bilden dich für den Pkw (Klasse B, inkl. Automatik/B197 und begleitetes Fahren ab 17) aus, für Anhänger (B96/BE) sowie für das Motorrad (A, A2, A1). Auf Wunsch auch als Intensivkurs. Sprich uns einfach an, welche Klasse zu dir passt.'},
+  {q:'Wann kann ich mit der Theorie anfangen?', a:'Termine für Theorie und Anmeldung machen wir individuell nach Vereinbarung. Ruf uns kurz an oder schick uns eine Anfrage – dann finden wir gemeinsam einen passenden Start.'},
+  {q:'Ab welchem Alter kann ich anfangen?', a:'Für die Klasse B kannst du mit dem begleiteten Fahren (BF17) schon mit 17 starten, den regulären Führerschein bekommst du mit 18. Für Motorrad-Klassen gelten je nach Klasse eigene Altersgrenzen – wir beraten dich gern.'},
+  {q:'Wie melde ich mich an?', a:'Am einfachsten über das Anfrageformular auf dieser Seite oder telefonisch unter 0221 78949730. Wir melden uns dann schnellstmöglich bei dir und klären alle Fragen persönlich.'},
+];
+const faqList=document.getElementById('faqList');
+FAQ.forEach((f)=>{
+  const el=document.createElement('div');
+  el.className='qa';
+  el.innerHTML=`<button onclick="this.parentNode.classList.toggle('open')">${f.q}
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></button>
+    <div class="ans"><p>${f.a}</p></div>`;
+  faqList.appendChild(el);
+});
+
+const modal=document.getElementById('modal'), box=document.getElementById('modalBox');
+function openClass(i){
+  const c=CLASSES[i];
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">${c.cat}</span>
+      <div class="big">${c.code}</div>
+      <h3>${c.name}</h3>
+    </div>
+    <div class="modal-body">
+      <p>${c.desc}</p>
+      <ul>${c.points.map(p=>`<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>${p}</span></li>`).join('')}</ul>
+      <button class="btn btn-primary" onclick="closeModal();openEnquiry('${c.name.replace(/&amp;/g,'&').replace(/'/g,'')}')">Jetzt anfragen</button>
+      <p class="disc">Kostenlose &amp; unverbindliche Beratung bei one-Drive.</p>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function openEnquiry(cls){
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">Anfrage</span>
+      <h3 style="font-size:1.4rem;margin-top:6px">Unverbindlich anfragen</h3>
+    </div>
+    <div class="modal-body" id="mBody">
+      <form onsubmit="submitForm(event,true)">
+        <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+        <div class="frow">
+          <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+          <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+        </div>
+        <div class="field"><label>Wunschklasse</label>
+          <select><option ${cls?'selected':''}>${cls||'Klasse B (Pkw)'}</option><option>Klasse B (Pkw)</option><option>Automatik / B197</option><option>Begleitetes Fahren ab 17 (BF17)</option><option>Anhänger (B96 / BE)</option><option>Motorrad (A / A2 / A1)</option><option>Intensivkurs</option><option>Noch unsicher</option></select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+        <p class="disc" style="margin-top:12px">Wir melden uns schnellstmöglich bei dir zurück.</p>
+      </form>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');document.body.style.overflow='';}
+function submitForm(e,inModal){
+  e.preventDefault();
+  if(inModal){
+    document.getElementById('mBody').innerHTML=`<div style="text-align:center;padding:20px 6px">
+      <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#12b58a" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+      <h3 style="margin:14px 0 8px;font-family:Poppins">Danke, wir haben deine Anfrage!</h3>
+      <p style="color:var(--muted)">Wir melden uns schnellstmöglich bei dir zurück. Bis bald bei one-Drive!</p></div>`;
+  }else{
+    document.getElementById('formInner').style.display='none';
+    document.getElementById('formSuccess').style.display='block';
+  }
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+</script>
+</body>
+</html>
